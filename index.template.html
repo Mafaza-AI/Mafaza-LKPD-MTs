@@ -183,7 +183,7 @@ button:disabled{opacity:.5;cursor:not-allowed}
 <div id="ytP" hidden>
 <div class="ytb"><span>Video Tutorial</span><span class="yta"><button type="button" id="ytMin" aria-label="Perkecil" title="Perkecil">&#8211;</button><button type="button" id="ytMax" aria-label="Perbesar" title="Perbesar">&#9633;</button><button type="button" id="ytX" aria-label="Tutup" title="Tutup">&#10005;</button></span></div>
 <div class="ytv"><div id="ytB" class="ytf" hidden><p>Video tutorial hanya dapat diputar saat halaman dibuka lewat alamat web (misalnya GitHub Pages), bukan dari pratinjau atau file lokal.</p></div><iframe id="ytF" title="Video tutorial Generator Prompt LKPD MTs" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-<a class="yto" href="https://youtu.be/KZ8uK8YmZDI" target="_blank" rel="noopener">Tidak terputar? Buka di YouTube</a>
+<a class="yto" href="https://youtu.be/UhIxQGph41Y" target="_blank" rel="noopener">Tidak terputar? Buka di YouTube</a>
 </div>
 </div>
 <script>
@@ -1360,7 +1360,7 @@ $("#dl").onclick=()=>{const a=document.createElement("a");a.href="data:text/plai
 document.addEventListener("input",e=>{if(e.target.id=="usia"){fillMp();fillGy();renderAkt();fillTm()}if(e.target.id=="mp"){fillTp();fillGy()}if(e.target.id=="tmq")fillTm();if(e.target.id=="prq")preList();$("#tb").classList.toggle("on",own()=="__own");$("#blk").classList.toggle("on",val("gy")=="b");$("#brb").classList.toggle("on",val("br")=="y");build()});
 $("#usia").innerHTML='<option value="">Pilih kelas...</option>'+AGE.map(a=>`<option>${a.l}</option>`).join("");fillMp();fillGy();renderAkt();fillTm();pre();gkMode();build();shw();
 /* ===== Video tutorial melayang ===== */
-{const ID="KZ8uK8YmZDI",WEB=/^https?:$/.test(location.protocol),S=$("#ytS"),P=$("#ytP"),F=$("#ytF"),FB=$("#ytB");
+{const ID="UhIxQGph41Y",WEB=/^https?:$/.test(location.protocol),S=$("#ytS"),P=$("#ytP"),F=$("#ytF"),FB=$("#ytB");
 const src=()=>"https://www.youtube.com/embed/"+ID+"?autoplay=1&rel=0&playsinline=1&modestbranding=1"+(WEB?"&origin="+encodeURIComponent(location.origin):"");
 const open=()=>{P.classList.remove("min");P.hidden=false;S.style.display="none";
  if(WEB){FB.hidden=true;F.hidden=false;$(".yto").hidden=false;F.src=src()}else{F.hidden=true;FB.hidden=false;$(".yto").hidden=true}};

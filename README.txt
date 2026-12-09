@@ -42,7 +42,7 @@ Catatan versi LKPD MTs:
 - Pencarian: kolom cari di Paket Siap Pakai dan Ide Tema Umum. Daftar tema, topik, dan gaya visual menyesuaikan kelas dan mata pelajaran (tanda bintang = gaya disarankan).
 - Tampilan: latar gelap (#0b1120) mengikuti contoh, aksen biru tua, judul putih, judul tetap satu baris sejajar logo di layar HP.
 - Generator Kode disembunyikan. Muncul otomatis hanya jika aktivitas terkait dicentang: Teka-Teki Silang, Cari Kata, Sandi dan Kriptografi (sandi Caesar), atau Labirin (labirin logika). Contoh kata dan petunjuk menyesuaikan mata pelajaran yang dipilih.
-- Video tutorial YouTube melayang di pojok kanan bawah: awalnya berupa stiker tombol play; klik untuk membuka, bisa diperkecil, diperbesar, atau ditutup (kembali menjadi stiker). Tautan: https://youtu.be/KZ8uK8YmZDI
+- Video tutorial YouTube melayang di pojok kanan bawah: awalnya berupa stiker tombol play; klik untuk membuka, bisa diperkecil, diperbesar, atau ditutup (kembali menjadi stiker). Tautan: https://youtu.be/UhIxQGph41Y
 - Pratinjau WhatsApp dan ikon tab memakai Mafaza_GP.png (latar transparan, 512x512) dengan deskripsi "Generator Prompt LKPD Tingkat MTs". Pratinjau WhatsApp hanya muncul jika situs sudah diunggah ke GitHub Pages (alamat https), bukan dari file lokal.
 - Gaya visual baru untuk mapel agama: "Ornamen geometri Islami" dan "Siluet dan ikon (tanpa wajah)".
 - Gaya visual baru: "Kartun chibi" (karakter siswa berkepala besar, mata besar, warna pastel). Tersedia di semua kelas dan mapel, jadi ikut direkomendasikan (bertanda bintang) untuk semua mapel kecuali SKI. Paket bergaya chibi memilih gaya ini otomatis. Paket chibi tidak dibuat untuk topik yang menyangkut Nabi, Rasul, malaikat, sahabat, dan tokoh nyata.
